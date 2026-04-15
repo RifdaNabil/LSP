@@ -1,0 +1,45 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fdfdfd;
+}
+
+/* Navbar */
+.navbar .nav-link {
+    font-weight: 600;
+}
+
+/* Hero */
+.hero {
+    background-color: #f8f9fa;
+}
+
+/* Card mobil */
+.card img {
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 1px solid #dee2e6;
+}
+
+/* Tombol */
+.btn-success, .btn-outline-success {
+    font-weight: 600;
+    transition: all 0.2s;
+}
+.btn-success:hover, .btn-outline-success:hover {
+    background-color: #198754;
+    color: #fff;
+    border-color: #198754;
+}
+
+/* Tentang Kami */
+#tentang {
+    background-color: #b9bcc0;
+}
+
+/* Footer */
+footer {
+    border-top: 1px solid #dee2e6;
+    background-color: #bdafaf;
+}

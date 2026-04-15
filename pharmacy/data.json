@@ -1,0 +1,26 @@
+[
+    {
+        "obat": "Prospan",
+        "foto": "https://s3.theasianparent.com/tap-assets-prod/wp-content/uploads/sites/6/2022/05/prospan-new.jpg",
+        "kategori": "Sirup",
+        "deskripsi": "Prospan adalah obat batuk herbal yang mengandung ekstrak daun ivy, digunakan untuk meredakan batuk berdahak dan mengencerkan dahak."
+    },
+    {
+        "obat": "Blackmores Multivitamins + Minerals",
+        "foto": "https://id-test-11.slatic.net/p/905d3bb71fa36c91aff294819a45d772.jpg",
+        "kategori": "Vitamin",
+        "deskripsi": "Blackmores Multivitamins + Minerals adalah suplemen vitamin dan mineral untuk memelihara kesehatan. Blackmores Multivitamins + Minerals juga baik dikonsumsi untuk meningkatkan energi dan menjaga stamina sepanjang hari."
+    },
+    {
+        "obat": "Arm Sling",
+        "foto": "https://img.everymarket.com/81an1a7nufi7xexvp74h0q37h547?width=800&height=800&format=jpg",
+        "kategori": "Alat Kesehatan",
+        "deskripsi": "Arm sling adalah alat medis berbentuk kain atau bahan khusus yang dilengkapi tali pengikat, dirancang untuk menopang lengan yang cedera, patah tulang, dislokasi, atau pasca operasi pada bahu, siku, atau pergelangan tangan. Alat ini membantu menjaga posisi lengan agar tetap stabil, mengurangi nyeri, dan mencegah pergerakan yang dapat memperparah cedera. "
+    },
+    {
+        "obat": "Analsik",
+        "foto": "https://1.bp.blogspot.com/-Qwz-G37iIaQ/XwQleNt_jnI/AAAAAAAACQs/tZmay5yab28BafCjGhFOp1JaumfVsOdaACK4BGAsYHg/w1200-h630-p-k-no-nu/analsik%2BPensilhitam.jpg",
+        "kategori": "Tablet",
+        "deskripsi": "Analsik adalah obat pereda nyeri sedang hingga berat yang mengandung kombinasi Metampiron (metamizole) dan Diazepam."
+    }
+]

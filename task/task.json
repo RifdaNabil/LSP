@@ -1,0 +1,23 @@
+[
+    {
+        "tugas": "Mengaji",
+        "deskripsi": "abc",
+        "foto": "https://www.dancow.co.id/sites/default/files/2023-04/8%20Cara%20Cepat%20Belajar%20Mengaji%20untuk%20Anak.jpg",
+        "kategori": "Pribadi",
+        "status": "Selesai"
+    },
+    {
+        "tugas": "dud",
+        "deskripsi": "ahuasduh",
+        "foto": "https://www.custompc.com/wp-content/sites/custompc/2023/05/Ferns.jpg",
+        "kategori": "Sekolah",
+        "status": "Selesai"
+    },
+    {
+        "tugas": "mengaji",
+        "deskripsi": "abc",
+        "foto": "https://img.lovepik.com/photo/50235/5954.jpg_wh300.jpg",
+        "kategori": "Lainnya",
+        "status": "Selesai"
+    }
+]

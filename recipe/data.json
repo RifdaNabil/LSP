@@ -1,0 +1,26 @@
+[
+    {
+        "nama": "Shawarma",
+        "foto": "https://thumbs.dreamstime.com/z/delicious-turkish-doner-kebab-grilled-meat-czech-republic-europe-191791603.jpg",
+        "kategori": "Makanan Berat",
+        "deskripsi": "Daging Ayam mix Sapi"
+    },
+    {
+        "nama": "Soto Banjar",
+        "foto": "https://salamadian.com/wp-content/uploads/2020/06/makanan-khas-indonesia.jpg",
+        "kategori": "Makanan Berat",
+        "deskripsi": "Lembut di Tenggorokan"
+    },
+    {
+        "nama": "Lumpi",
+        "foto": "https://sahabatnesia.com/wp-content/uploads/2017/11/1-1.jpg",
+        "kategori": "Snack",
+        "deskripsi": "Renyah"
+    },
+    {
+        "nama": "Es Campur",
+        "foto": "https://images.tokopedia.net/img/KRMmCm/2022/11/2/486882fd-b310-4426-a13e-55dd3fac2bb7.jpg",
+        "kategori": "Minuman",
+        "deskripsi": "SEGARAA"
+    }
+]
